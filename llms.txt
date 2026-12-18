@@ -1,0 +1,9 @@
+# Device Test
+
+> Free browser-based hardware test for phones, tablets and laptops. Tests touch, display, sound, camera, sensors, keyboard and more. No app or sign-up; results stay on your device.
+
+## Pages
+- [Home and tests](https://devicetest.haldarai.cv/): run hardware tests and copy a report
+- [About](https://devicetest.haldarai.cv/about.html): what the tool can and can’t check
+- [Privacy](https://devicetest.haldarai.cv/privacy.html): data and advertising
+- [Contact](https://devicetest.haldarai.cv/contact.html): Subhojit@HaldarAi.cv
