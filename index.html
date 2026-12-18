@@ -39,41 +39,46 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devicetest.haldarai.cv/#org","name":"Device Test","url":"https://devicetest.haldarai.cv/","logo":{"@type":"ImageObject","url":"https://devicetest.haldarai.cv/icon-512.png","width":512,"height":512},"email":"Subhojit@HaldarAi.cv","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"Subhojit@HaldarAi.cv","availableLanguage":"English"}},{"@type":"WebSite","@id":"https://devicetest.haldarai.cv/#website","url":"https://devicetest.haldarai.cv/","name":"Device Test","description":"Test your phone, tablet or laptop in your browser. Check touch screen, display, speaker, microphone, camera, sensors, keyboard and more. Free, no app, no sign-up.","inLanguage":"en","publisher":{"@id":"https://devicetest.haldarai.cv/#org"}},{"@type":"WebPage","@id":"https://devicetest.haldarai.cv/#webpage","url":"https://devicetest.haldarai.cv/","name":"Device Test: Free Online Hardware Test for Phones & Laptops","description":"Test your phone, tablet or laptop in your browser. Check touch screen, display, speaker, microphone, camera, sensors, keyboard and more. Free, no app, no sign-up.","isPartOf":{"@id":"https://devicetest.haldarai.cv/#website"},"about":{"@id":"https://devicetest.haldarai.cv/#app"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://devicetest.haldarai.cv/og-image.png","width":1200,"height":630},"inLanguage":"en"},{"@type":"WebApplication","@id":"https://devicetest.haldarai.cv/#app","name":"Device Test","url":"https://devicetest.haldarai.cv/","description":"Test your phone, tablet or laptop in your browser. Check touch screen, display, speaker, microphone, camera, sensors, keyboard and more. Free, no app, no sign-up.","applicationCategory":"UtilitiesApplication","applicationSubCategory":"Hardware diagnostics","operatingSystem":"Any (runs in a web browser)","browserRequirements":"Requires JavaScript and a modern browser","isAccessibleForFree":true,"inLanguage":"en","image":"https://devicetest.haldarai.cv/og-image.png","featureList":["Touch screen test","Multi-touch test","Mouse and trackpad test","Keyboard test","Display dead pixel test","Screen refresh rate test","Speaker test","Microphone test","Camera test","Media devices check","Motion sensor test","Accelerometer test","Gyroscope test","Screen rotation test","Location (GPS) test","Network test","Graphics (WebGL) test","Game controller test"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://devicetest.haldarai.cv/#org"}},{"@type":"FAQPage","@id":"https://devicetest.haldarai.cv/#faq","mainEntity":[{"@type":"Question","name":"Is Device Test free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There’s no account and no app to install. The site is supported by advertising."}},{"@type":"Question","name":"Does it work on phones, tablets and laptops?","acceptedAnswer":{"@type":"Answer","text":"Yes. Device Test only uses standard browser features and hides tests your device can’t run, such as motion sensors on a laptop or mouse tests on a phone. Those show as Not on this device and don’t count toward your score. Camera, microphone and location need a secure (HTTPS) page, and iPhone asks permission before motion tests. The game controller test appears once a controller is connected."}},{"@type":"Question","name":"Is my data sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Test results, camera and microphone data stay in your browser. The privacy policy explains how advertising cookies work."}},{"@type":"Question","name":"Why does a test ask for permission?","acceptedAnswer":{"@type":"Answer","text":"Camera, microphone, location and motion tests need the same permission any website needs. You can deny it and mark the test Not working, or allow it for this visit only."}},{"@type":"Question","name":"Why does a test fail when my phone seems fine?","acceptedAnswer":{"@type":"Answer","text":"A blocked permission, an old browser or a switched-off browser feature can look like a hardware fault. Allow access in your browser settings and run the test again."}},{"@type":"Question","name":"Can Device Test find dead pixels?","acceptedAnswer":{"@type":"Answer","text":"The Display test fills the screen with solid colors so dead pixels, stains and tinted edges are easy to spot by eye. It can’t detect them automatically."}}]}]}</script>
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@500;700;800&family=Figtree:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="super_money.css"><link rel="stylesheet" href="style.css">
 <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <header class="hero"><div class="w">
-  <a class="brand" href="./"><img src="favicon.svg" alt="" width="36" height="36">Device Test</a>
+  <div class="bar"><a class="brand" href="./"><img src="favicon.svg" alt="" width="36" height="36">Device Test</a><nav class="nav" aria-label="Main"><a href="./" aria-current="page">Tests</a><a href="about.html">About</a><a href="privacy.html" class="nx">Privacy</a><a href="contact.html">Contact</a></nav></div>
   <div class="hg">
-    <div>
+    <div class="hc">
       <h1>Test every part of your phone, tablet or laptop.</h1>
       <p class="lead">Quick checks for touch, screen, sound, camera, sensors, keyboard and more. Device Test shows the tests your phone, tablet or laptop can run. Run one, or run them all in a row.</p>
-      <button class="cta" id="all" type="button">Run all tests</button>
+      <div class="acts"><button class="cta" id="all" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Run all tests</button><a class="ghost" href="#tests">Pick a test</a></div>
+      <ul class="trust"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>Free, no sign-up</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Runs in your browser</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Results stay on your device</li></ul>
     </div>
-    <div class="card"><b id="score">0 of 0 passing</b><div class="meter" aria-hidden="true"><i id="pr"></i></div><p id="verdict" role="status"></p></div>
+    <div class="dial" id="dial" data-s="idle" style="--v:0"><div class="phone">
+      <div class="rw"><svg class="rg" viewBox="0 0 120 120" aria-hidden="true"><circle class="rt" cx="60" cy="60" r="50" pathLength="100"/><circle class="rv" cx="60" cy="60" r="50" pathLength="100"/></svg><div class="rc"><b id="pn">0</b><span id="score">of 0 passing</span></div></div>
+      <p id="verdict" role="status"></p>
+    </div></div>
   </div>
 </div></header>
 
 <main class="w">
   <noscript><p class="hint">Device Test needs JavaScript to run its tests.</p></noscript>
-  <section>
+  <section id="tests">
     <div class="th"><h2>Hardware tests</h2>
       <div class="srch" role="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" enterkeyhint="search" placeholder="Search tests, like camera or touch" aria-label="Search hardware tests" autocomplete="off" spellcheck="false"><button id="qx" type="button" aria-label="Clear search" hidden>✕</button></div></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter tests by category"></div>
     <p class="hint" id="qc" aria-live="polite"></p>
     <div class="tiles" id="tiles"></div>
     <p class="empty" id="qe" hidden>No tests match. Try a word like “screen”, “audio” or “sensor”.</p>
   </section>
   <section><h2>This device</h2><dl id="info"></dl></section>
-  <section><h2>Your report</h2><pre id="rp"></pre><button class="btn go" id="cp" type="button">Copy report</button></section>
+  <section><h2>Your report</h2><pre id="rp"></pre><button class="btn go" id="cp" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h9"/></svg>Copy report</button></section>
 
   <section id="guide" class="prose"><h2>How Device Test works</h2>
     <p>Device Test runs inside your browser and uses the same sensors and permissions any website can ask for. Each test asks you to do something simple, like touching every square or speaking into the microphone, and then marks the result. You can also mark a test yourself with Works or Not working.</p>
     <p>Test results, camera pictures, microphone sound and location stay on your device. Permission prompts come from your browser, so you can say no at any time.</p>
     <p>A web page can’t reach everything. Physical buttons, the charging port, battery health, the SIM and cellular signal need your device’s own diagnostics. We also leave out features that aren’t reliable in every browser, such as Bluetooth scanning, fingerprint unlock, flashlight control, vibration, battery level and compass. On many Samsung phones, dialing *#0*# opens a built-in test menu.</p>
-    <h3>Buying a used phone? Check these first</h3>
+    <aside class="check"><h3>Buying a used phone? Check these first</h3>
     <ul>
       <li>Ask the seller to factory reset the phone and sign out of their accounts.</li>
       <li>Run every test in Device Test and keep the report.</li>
@@ -83,21 +88,10 @@
       <li>Open battery health in Settings. A web page can’t read it.</li>
       <li>Look up the IMEI to confirm the phone isn’t blocked or reported stolen.</li>
       <li>Charge it with your own cable and charger.</li>
-    </ul>
+    </ul></aside>
   </section>
 
-  <section id="what" class="prose"><h2>What Device Test checks</h2>
-    <h3>Screen and touch</h3>
-    <p>The Touch screen test asks you to light up a grid of squares to find dead zones. Multi-touch checks that five fingers register at once. The Display test fills the screen with solid colors and a gradient so dead pixels, stains and uneven tint stand out, and the Refresh rate test measures how many frames per second your screen draws.</p>
-    <h3>Sound and camera</h3>
-    <p>The Speaker test plays tones through the left, right or both channels and speaks a short phrase. The Microphone test shows a live level meter as you talk. The Camera test previews the front and rear cameras and takes a still photo, and Media devices counts the cameras and microphones your browser can see.</p>
-    <h3>Sensors and movement</h3>
-    <p>Motion sensors, Accelerometer and Gyroscope read your device’s tilt, shake and rotation in real time. Rotation confirms that the screen turns when you turn the device, and Location gets a GPS fix and shows its accuracy.</p>
-    <h3>Connections and graphics</h3>
-    <p>The Network test shows whether your browser sees a connection and times a round trip. The Graphics test reports your GPU name and WebGL limits.</p>
-    <h3>Keyboard, mouse and controllers</h3>
-    <p>The Keyboard test checks that keys register. Mouse and trackpad checks left, right and double clicks plus scrolling, and the Game controller test reads the buttons and sticks of a connected gamepad.</p>
-  </section>
+  <section id="what" class="prose"><h2>What Device Test checks</h2><div class="grp"><div><h3><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>Screen and touch</h3><p>The Touch screen test asks you to light up a grid of squares to find dead zones. Multi-touch checks that five fingers register at once. The Display test fills the screen with solid colors and a gradient so dead pixels, stains and uneven tint stand out, and the Refresh rate test measures how many frames per second your screen draws.</p></div><div><h3><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4zM15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg></span>Sound and camera</h3><p>The Speaker test plays tones through the left, right or both channels and speaks a short phrase. The Microphone test shows a live level meter as you talk. The Camera test previews the front and rear cameras and takes a still photo, and Media devices counts the cameras and microphones your browser can see.</p></div><div><h3><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="8" ry="3.2"/><path d="M12 4v16"/></svg></span>Sensors and movement</h3><p>Motion sensors, Accelerometer and Gyroscope read your device’s tilt, shake and rotation in real time. Rotation confirms that the screen turns when you turn the device, and Location gets a GPS fix and shows its accuracy.</p></div><div><h3><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M12 19.5h.01"/></svg></span>Connections and graphics</h3><p>The Network test shows whether your browser sees a connection and times a round trip. The Graphics test reports your GPU name and WebGL limits.</p></div><div><h3><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg></span>Keyboard, mouse and controllers</h3><p>The Keyboard test checks that keys register. Mouse and trackpad checks left, right and double clicks plus scrolling, and the Game controller test reads the buttons and sticks of a connected gamepad.</p></div></div></section>
 
   <div class="ad"><small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
 
