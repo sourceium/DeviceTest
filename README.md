@@ -1,6 +1,10 @@
 # Device Test
 
-Static site for GitHub Pages. Live URL: https://devicetest.haldarai.cv/ (repo Pages URL https://sourceium.github.io/DeviceTest/ redirects there once the custom domain is set).
+Static site for GitHub Pages. 
+Live URL: https://devicetest.haldarai.cv 
+
+repo Pages URL : https://sourceium.github.io/DeviceTest/ 
+redirects there once the custom domain is set).
 
 ## Publish
 1. Push everything in this folder to the root of the `sourceium/DeviceTest` repo (branch `main`). Keep `.nojekyll`, `CNAME` and `.well-known/`.
